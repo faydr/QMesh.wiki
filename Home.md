@@ -1,7 +1,12 @@
 # Welcome to the QMesh wiki!
 
-## Forward Error Correction (FEC) docs: 
+## Forward Error Correction (FEC)
+QMesh is currently working to implement Forward Error Correction (FEC) into its communications stack. While LoRa does provide some built-in forward error correction, it's a fairly basic Hamming code. By using more advanced codes (RSV, LDPC, turbo, etc.), we can probably improve the receive sensitivity of the radio. Moreover, these more-sophisticated codes may enable lower Packet Error Rates (PER) under the challenging, collision-rich environment of a synchronized flooded mesh. Currently, I am investigating using Reed-Solomon and convolutional codes from the Libcorrect project. While LDPC and turbo codes are better codes (i.e., they get closer to the Shannon channel capacity limit while being less computationally-complex), Libcorrect seems to require less implementation effort to use. As a result, QMesh will start off with the FEC provided by Libcorrect.
+
+### Documents:
 * [Coding Gains using Convolutional Codes ](http://www.eecs.umich.edu/courses/eecs555/chap9.pdf)
+* [Haystack presentation about using LDPC with LoRa](https://medium.com/@patburns/announcing-haystack-xr-mode-for-lora-fbf667164933)
+* [Libcorrect (easy-to-use implementation of Reed-Solomon and convolutional codes](https://github.com/quiet/libcorrect)
 
 ## Hardware
 QMesh currently uses STM32 Nucleo boards with Mbed/Arduino shields. Two shields are used: an [SX1272](https://os.mbed.com/components/SX1272MB2xAS/) (or [https://os.mbed.com/components/SX1276MB1xAS/](SX1276)) Mbed shield, and a home-grown EEPROM shield for storing configuration and potential future logging ([KiCad Project](https://drive.google.com/open?id=1ueeo_N6TB14Pz7Nz8ymqp49NKRSyvyR8)). I am currently working on adapting some 1W modules to the Arduino/Mbed shield form factor, which should hopefully allow for considerably longer ranges in the future.
