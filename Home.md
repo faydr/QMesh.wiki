@@ -22,3 +22,4 @@ Once the tools are installed, clone the QMesh repo. Everything you need should b
 
 
 ## Discord Development
+We will discuss things on Discord.
