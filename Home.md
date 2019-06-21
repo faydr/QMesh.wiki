@@ -19,3 +19,6 @@ QMesh currently uses the Mbed framework. Please see [these instructions](https:/
 I am using Mbed Studio for a lot of the development, since it provides a reasonably easy-to-use IDE. You can download it [here](https://os.mbed.com/studio/). Note that it is an alpha version, so there's various quirks and brokenness about it. That being said, it does its job reasonably well. Note that it comes with the ARMC6 compiler. While you can load code on either of the previously-mentioned STM32 nucleo boards, only the NUCLEO-F412ZG supports single-step debugging.
 
 Once the tools are installed, clone the QMesh repo. Everything you need should be there, except for `mbed-os`. To get `mbed-os`, type `mbed new .` in the directory that you just cloned. Doing this will cause the Mbed tools to clone `mbed-os` into the directory. Note that `mbed-os` is pushing almost a gigabyte of source, so you might want to make some coffee while you wait. After that's checked out, you should be good to go, either with the command line or with Mbed Studio. The initial compile will take some time, as it has to compile the whole of `mbed-os`.
+
+
+## Discord Development
