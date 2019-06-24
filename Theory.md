@@ -15,6 +15,7 @@
 ## Per-Symbol Offsets
 
 ## Controlled Adding of Frequency Error
+Since LoRa has a high tolerance (up to 20%-25% of the modulated bandwidth) for frequency error, it is possible to add controlled amounts of frequency error to transmissions to spread out different transmissions in order to reduce interference between concurrent transmissions.
 
 ## Orthogonal Frequency Hopping
 
