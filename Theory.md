@@ -11,6 +11,12 @@
 # The QMesh Approach
 
 ## LoRa
+LoRa is Semtech's proprietary implementation of Chirp Spread Spectrum (CSS), designed to be used for ultra-low-power, low-bitrate IoT applications. It is the underlying waveform used by the LoRaWAN Low-Power Wide-Area Network (LPWAN) protocol. LoRa provides several key advantages over other, commonly-used modulations, such as FSK:
+1. **Higher receive sensitivity.** LoRa can provide 8dB (or more) receive sensitivity versus FSK.
+2. **Improved resistance to multipath fading.** The wide modulated bandwidth, along with support for per-symbol frequency hopping, provides this capability.
+3. **Orthogonality.** Different spreading factors are somewhat orthogonal to each other. Moreover, it is possible to swap the I and Q samples in the LoRa modem to reverse the chirp polarity. Doing so provides further orthogonality. These orthogonal modulations can be utilized to allow independent communications to occur at the same time and on the same RF channel.
+4. **Interference resistance.** LoRa, like other spread spectrum modulation techniques, resists narrowband interference, which appears as noise to the receiver.
+5. **Constant envelope.** Like FSK and PSK, LoRa is constant envelope. This allows it to be used with the same ow-cost amplifiers used with FM, DMR, P25, etc. Constant envelope modulations also enjoy the FM capture effect, where the receiver will automatically receive one of two identical, colliding signals if one signal is at least 6dB stronger than the other one.
 
 ## Per-Symbol Offsets
 
