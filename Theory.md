@@ -1,12 +1,19 @@
 # Mesh Network
 Mesh networks are networks that cooperatively transfer between nodes in a non-hierarchical manner. By connecting to as many nodes as possible, they can provide redundancy against unreliable links. They are commonly used with wireless networks, where interference and fading can make connections unreliable.
 
-![Diagram of a mesh network.](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg). Source: [Source of Diagram](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg)
+![Diagram of a mesh network.](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg). [Source of Diagram](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg)
 
 ## Synchronized Mesh Network
 A synchronized mesh network is where mesh nodes communicate in a time-synchronized manner. Such time synchronization facilitates time-division channel access methods such as Time-Division Multiple Access (TDMA).
 
 ## Flooding
+There exist two major types of methods for conveying data across a mesh network: _routing_ and _flooding_. Routed networks carry data over a specific route between nodes, while flooding sends data to every node in the mesh network. While routing is more efficient and minimizes unnecessary communication, it suffers from several drawbacks:
+1. **Need for route discovery.** Nodes need to be aware of their neighbors so that they can build routes. Doing so requires that the nodes periodically communicate with each other. Dynamically changing network environments (nodes coming on and offline, moving around, etc.) makes neighbor discovery and building new routes even more challenging.
+2. **Multi-Hop Routing.** Multi-hop routes can become quite complicated, especially as the number of hops exceeds 6.
+3. **Self-healing.** Self-healing is more challenging with routed networks, as new routes need to be developed as nodes enter and exit and move around.
+4. **Hidden stations.** When wireless nodes have different RF communications capabilities, such as differing transmit power levels, a hidden station scenario may occur where low power nodes may be able to hear high power nodes, but high power nodes cannot hear them. While such a scenario precludes two-way communication, there are use cases where one-way communications with the low-power nodes would still be useful.
+
+Another advantage that flooding provides versus many types of routing is spatial diversity. Transmitting the same data via multiple nodes gives a receiving station multiple opportunities to receive the same data.
 
 ## Synchronized Flooding
 
