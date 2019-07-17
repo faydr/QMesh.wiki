@@ -1,7 +1,7 @@
 # Mesh Network
 Mesh networks are networks that cooperatively transfer between nodes in a non-hierarchical manner. By connecting to as many nodes as possible, they can provide redundancy against unreliable links. They are commonly used with wireless networks, where interference and fading can make connections unreliable.
 
-![Diagram of a mesh network.](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg).
+![Diagram of a mesh network.](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg). Source: [Source of Diagram](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-08-84/Mesh_2500_20graphicB_5F00_W.jpg)
 
 ## Synchronized Mesh Network
 A synchronized mesh network is where mesh nodes communicate in a time-synchronized manner. Such time synchronization facilitates time-division channel access methods such as Time-Division Multiple Access (TDMA).
