@@ -13,7 +13,7 @@ There exist two major types of methods for conveying data across a mesh network:
 3. **Self-healing.** Self-healing is more challenging with routed networks, as new routes need to be developed as nodes enter and exit and move around.
 4. **Hidden stations.** When wireless nodes have different RF communications capabilities, such as differing transmit power levels, a hidden station scenario may occur where low power nodes may be able to hear high power nodes, but high power nodes cannot hear them. While such a scenario precludes two-way communication, there are use cases where one-way communications with the low-power nodes would still be useful.
 
-Another advantage that flooding provides versus many types of routing is spatial diversity. Transmitting the same data via multiple nodes gives a receiving station multiple opportunities to receive the same data.
+Another advantage that flooding provides versus many types of routing is spatial diversity. Transmitting the same data via multiple nodes gives a receiving station multiple opportunities to receive the same data. Such diversity can allow the receiving station to successfully receive the signal in spite of e.g. interference and multipath fading.
 
 ## Synchronized Flooding
 
