@@ -8,7 +8,7 @@ QMesh's hardware architecture partitions the QMesh system into the QMesh-MAC and
 
 ## QMesh-MAC
 
-![QMesh Standalone Node](https://faydrus.files.wordpress.com/2019/07/standalone-node-cropped.png)
+![QMesh Standalone Node](https://faydrus.files.wordpress.com/2019/07/standalone-node-cropped-1.png)
 
 QMesh-MAC hardware consists of a LoRa radio (Semtech SX127x, SX126x) interfacing with a high-performance microcontroller over the radio's SPI interface. The microcontroller should be high enough performance to be able to receive QMesh frames, check their validity, and retransmit them at the right time. Ideally, the microcontroller should be fast enough to perform forward error correction encoding and decoding within the time constraints of the QMesh-MAC protocol. As an example, the current development examples of QMesh use at least an ARM Cortex-M4 at 80MHz.
 
