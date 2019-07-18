@@ -1,4 +1,5 @@
 ## Bibliography
 
 [1] Liao, Chun-Hao & Zhu, Guibing & Kuwabara, Daiki & Suzuki, Makoto & Morikawa, Hiroyuki. (2017). Multi-Hop LoRa Networks Enabled by Concurrent Transmission. IEEE Access. PP. 1-1. 10.1109/ACCESS.2017.2755858. 
+
 [2] F. Ferrari, M. Zimmerling, L. Thiele and O. Saukh, "Efficient network flooding and time synchronization with Glossy," Proceedings of the 10th ACM/IEEE International Conference on Information Processing in Sensor Networks, Chicago, IL, 2011, pp. 73-84.
