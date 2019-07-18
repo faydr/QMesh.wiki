@@ -50,4 +50,4 @@ More advanced FEC algorithms allow for:
 * Better receive performance (up to 6-7dB, and up to 3-4dB at an identical bitrate).
 * Better resistance to slow fading
 * Better resistance to interference (such as from other colliding packets)
-Current implementations use either a convolutional code (a.k.a. a "Viterbi" code) or a Reed-Solomon-Viterbi (RSV) code. These codes have been successfully used in Wi-Fi, and various NASA spacecraft. Future versions of QMesh may use more advanced Low Density Parity Check (LDPC) codes.
+Current implementations use either a convolutional code (a.k.a. a "Viterbi" code) or a Reed-Solomon-Viterbi (RSV) code. These codes come from Brian Armstrong's `libcorrect` library[4]. These codes have been successfully used in Wi-Fi, and various NASA spacecraft. Future versions of QMesh may use more advanced Low Density Parity Check (LDPC) codes.
