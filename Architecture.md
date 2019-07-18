@@ -10,7 +10,9 @@ QMesh-MAC hardware consists of a LoRa radio (Semtech SX127x, SX126x) interfacing
 Low-latency access to the SPI interface is essential due to the synchronized nature of the QMesh-MAC protocol. As a result, a microcontroller running either bare metal or an RTOS or an FPGA is necessary. A Linux SBC like a Raspberry Pi is unlikely to work properly, and a USB->SPI interface to a LoRa modem is most likely a complete nonstarter due to USB's _very_ high latency (on the order of 10s of ms).
 
 ## QMesh-APP
+*NOTE:* _QMesh-APP is currently less well-defined than QMESH-MAC._ In general, QMesh-APP is expected to be more user-facing, and can include a bunch of different possible applications such as: test/chat, push-to-talk (PTT) voice, and/or telemetry.
 
+In general, these applications have less "bare metal" requirements than QMesh-MAC does. Generally, the hardware will need to support a UI for texting, audio input/output for voice communications, and/or a GPS receiver or other sensors for telemetry. For early PoC's, this will probably be a PC interfacing with a QMesh-MAC device over a USB->UART cable. More advanced designs will try to use a smartphone for these features, given that a smartphone provides a compact, energy-efficient GUI with audio and video interfacing and a GPS receiver. To enable the phone to interface with a QMesh device, there will need to be some sort of wireless interface between QMesh and the smartphone, such as Wi-Fi or BLE using an ESP32/ESP8266.
 
 # Software Architecture
 ## QMesh-MAC
