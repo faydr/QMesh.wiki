@@ -16,8 +16,10 @@ There exist two major types of methods for conveying data across a mesh network:
 Another advantage that flooding provides versus many types of routing is spatial diversity. Transmitting the same data via multiple nodes gives a receiving station multiple opportunities to receive the same data. Such diversity can allow the receiving station to successfully receive the signal in spite of e.g. interference and multipath fading.
 
 ## Synchronized Flooding
+Synchronized flooding causes the retransmission events to occur at preceisely-timed intervals. A key benefit of synchronized flooding is that the highly controlled retransmission intervals make it straightforward to implement streaming data, which in QMesh will be ultimately leveraged for carrying voice.
 
 ## Broadcast Storm Problem
+A major potential issue with flooding, and especially synchronized flooding where multiple nodes retransmit at the same time, is large-scale collisions. Large numbers of collisions can cause the performance of the network to drop considerably, as transmission failures cause data communications to be retransmitted, and the communication medium becomes useless. The following sections discuss the different methods used by QMesh to mitigate these destructive collisions and thus avoid the broadcast storm problem.
 
 # The QMesh Approach
 QMesh can utilize one or more techniques to allow for successful reception of one of the simultaneously-transmitted packets. Different techniques can be combined to improve collision receiption, depending on the needs of different scenarios (spectrum availability, node density, etc.).
