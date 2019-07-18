@@ -33,6 +33,7 @@ LoRa is Semtech's proprietary implementation of Chirp Spread Spectrum (CSS), des
 5. **Constant envelope.** Like FSK and PSK, LoRa is constant envelope. This allows it to be used with the same ow-cost amplifiers used with FM, DMR, P25, etc. Constant envelope modulations also enjoy the FM capture effect, where the receiver will automatically receive one of two identical, colliding signals if one signal is at least 6dB stronger than the other one.
 
 ## Per-Symbol Offsets
+Adding a small offset (i.e., an offset of less than one LoRa symbol period) helps reduce the likelihood of destructive collisions. This technique was demonstrated in [1].
 
 ## Controlled Adding of Frequency Error
 Since LoRa has a high tolerance (up to 20%-25% of the modulated bandwidth) for frequency error, it is possible to add controlled amounts of frequency error to transmissions to spread out different transmissions in order to reduce interference between concurrent transmissions.
