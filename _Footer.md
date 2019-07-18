@@ -7,3 +7,5 @@
 [3] T. R. Halford and K. M. Chugg, "Barrage Relay Networks," 2010 Information Theory and Applications Workshop (ITA), San Diego, CA, 2010, pp. 1-8.
 
 [4] B. Armstrong, "C library for Convolutional codes and Reed-Solomon", https://github.com/quiet/libcorrect .
+
+[5] P. Burns, "Announcing Haystack XR Mode for LoRa", https://medium.com/@patburns/announcing-haystack-xr-mode-for-lora-fbf667164933.
