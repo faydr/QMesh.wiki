@@ -7,6 +7,9 @@ A minimum implementation of QMesh comprises a device that implements the QMesh-M
 QMesh's hardware architecture partitions the QMesh system into the QMesh-MAC and QMesh-APP components. Using separate hardware components allows for modular development and debugging of two components with fairly distinct hardware needs, which are discussed hereafter.
 
 ## QMesh-MAC
+
+![QMesh Standalone Node](https://cdn.hackaday.io/files/1614916909230944/Standalone%20Node.png)
+
 QMesh-MAC hardware consists of a LoRa radio (Semtech SX127x, SX126x) interfacing with a high-performance microcontroller over the radio's SPI interface. The microcontroller should be high enough performance to be able to receive QMesh frames, check their validity, and retransmit them at the right time. Ideally, the microcontroller should be fast enough to perform forward error correction encoding and decoding within the time constraints of the QMesh-MAC protocol. As an example, the current development examples of QMesh use at least an ARM Cortex-M4 at 80MHz.
 
 Low-latency access to the SPI interface is essential due to the synchronized nature of the QMesh-MAC protocol. As a result, a microcontroller running either bare metal or an RTOS or an FPGA is necessary. A Linux SBC like a Raspberry Pi is unlikely to work properly, and a USB->SPI interface to a LoRa modem is most likely a complete nonstarter due to USB's _very_ high latency (on the order of 10s of ms).
