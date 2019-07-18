@@ -4,6 +4,8 @@ QMesh's system consists of two key components: the low-level MAC layer, and the 
 A minimum implementation of QMesh comprises a device that implements the QMesh-MAC. Typically, these devices serve as standalone repeaters, although they can also interface with other devices over a relatively low-speed byte interface such as a UART.
 
 # Hardware Architecture
+QMesh's hardware architecture partitions the QMesh system into the QMesh-MAC and QMesh-APP components. Using separate hardware components allows for modular development and debugging of two components with fairly distinct hardware needs, which are discussed hereafter.
+
 ## QMesh-MAC
 QMesh-MAC hardware consists of a LoRa radio (Semtech SX127x, SX126x) interfacing with a high-performance microcontroller over the radio's SPI interface. The microcontroller should be high enough performance to be able to receive QMesh frames, check their validity, and retransmit them at the right time. Ideally, the microcontroller should be fast enough to perform forward error correction encoding and decoding within the time constraints of the QMesh-MAC protocol. As an example, the current development examples of QMesh use at least an ARM Cortex-M4 at 80MHz.
 
