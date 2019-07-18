@@ -5,3 +5,5 @@
 [2] F. Ferrari, M. Zimmerling, L. Thiele and O. Saukh, "Efficient network flooding and time synchronization with Glossy," Proceedings of the 10th ACM/IEEE International Conference on Information Processing in Sensor Networks, Chicago, IL, 2011, pp. 73-84.
 
 [3] T. R. Halford and K. M. Chugg, "Barrage Relay Networks," 2010 Information Theory and Applications Workshop (ITA), San Diego, CA, 2010, pp. 1-8.
+
+[4] B. Armstrong, "C library for Convolutional codes and Reed-Solomon", https://github.com/quiet/libcorrect .
