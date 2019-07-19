@@ -26,3 +26,4 @@ In general, these applications have less "bare metal" requirements than QMesh-MA
 ## QMesh-MAC
 
 ## QMesh-APP
+![Software architecture for the full client node.](https://faydrus.files.wordpress.com/2019/07/sw-client-node-esp32.png)
