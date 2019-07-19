@@ -42,6 +42,9 @@ Since LoRa has a high tolerance (up to 20%-25% of the modulated bandwidth) for f
 LoRa supports per-symbol frequency hopping, mainly to meet regulatory requirements for frequency hopping and dwell time. QMesh leverages this frequency hopping to allow for concurrent transmissions, at a given time, to exist on completely-different frequencies. Through careful frequency selection and offsetting transmissions by multiples of the symbol time, QMesh reduces the likelihood that concurrent transmissions will collide on identical frequencies.
 
 ## Slotted ALOHA Preambles
+
+![Slotted ALOHA preambles.](https://faydrus.files.wordpress.com/2019/07/slotted-aloha-preambles-e1563561795759.png)
+
 While LoRa supports frequency hopping on the data symbols, the preamble must stay on the first frequency. As a result, the preambles can still collide. To reduce the likelihood of these collisions, QMesh supports a slotted ALOHA mechanism for offsetting the preambes within a given time slot.
 
 ## Improved Forward Error Correction
