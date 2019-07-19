@@ -16,7 +16,7 @@ Low-latency access to the SPI interface is essential due to the synchronized nat
 
 ## QMesh-APP
 
-![QMesh Node with APP Support](https://faydrus.files.wordpress.com/2019/07/client-node-esp32-cropped.png)
+![QMesh Node with APP Support](https://faydrus.files.wordpress.com/2019/07/client-node-esp32-cropped-1.png)
 
 *NOTE:* _QMesh-APP is currently less well-defined than QMESH-MAC._ In general, QMesh-APP is expected to be more user-facing, and can include a bunch of different possible applications such as: test/chat, push-to-talk (PTT) voice, and/or telemetry.
 
