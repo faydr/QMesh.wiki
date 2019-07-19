@@ -2,7 +2,7 @@
 
 It is a synchronized flooded mesh. Below is a crude diagram of the general protocol:
 
-![Protocol Overview](https://cdn.hackaday.io/images/5108371538053971628.png)
+![Protocol Overview](https://faydrus.files.wordpress.com/2019/07/mesh-slotting-example-e1563551812657.png)
 
 The overall approach is fairly simple: Transmissions are determined using a TDMA framework. When a node receives a QMesh frame, it waits a timeslot, and then retransmits it. Likewise, if the node is the originator, it sends frame _n_, waits a timeslot, and then sends frame _n+1_. Doing so provides a isochronous stream, allowing for low datarate streams like vocoder-encoded voice.
 
