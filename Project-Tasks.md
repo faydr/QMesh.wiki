@@ -1,7 +1,11 @@
 # General Timeline
 1. Get basic data communications working
 2. Test streaming performance
-3. 
+3. Develop standalone node
+4. Prototype streaming voice using PC
+5. Get ESP32-based voice streaming working using UDP
+6. Prototype streaming voice using Javascript-based client application
+7. Develop ESP32-based Websockets interface communicating with a smartphone-based Javascript application
 
 # Tasks
 
