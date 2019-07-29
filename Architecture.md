@@ -26,7 +26,7 @@ In general, these applications have less "bare metal" requirements than QMesh-MA
 ## QMesh-MAC
 ![Software architecture for the standalone node.](https://faydrus.files.wordpress.com/2019/07/sw-client-node-standalone-e1563542809731.png)
 
-![Packet Processing FSM.](https://faydrus.files.wordpress.com/2019/07/packet-processing-fsm-e1564364977672.png)
+![Packet Processing FSM.](https://faydrus.files.wordpress.com/2019/07/packet-processing-fsm-1-e1564365211484.png)
 
 ## QMesh-APP
 ![Software architecture for the full client node.](https://faydrus.files.wordpress.com/2019/07/sw-client-node-esp32.png)
