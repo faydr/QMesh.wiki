@@ -9,6 +9,8 @@
 1. Try to get the CAD-extra-sensitivity hack working
 2. Try to get soft decoding working
 3. Test out simple diversity combining
+4. Test out advanced diversity combining
+5. Make the ultra-narrow settings work
 
 
 # Next board spin wishlist
