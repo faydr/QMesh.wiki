@@ -18,4 +18,4 @@
 2. DRA818V for FM 2m support. Requires the addition of a 4.2V supply and a 2m/70cm diplexer on the board.
 3. Go to 4 layers?
 4. Make the diplexer optional, so that we can support 33cm as an option?
-5. 
+5. Fix the reversed I2C signal for the display
