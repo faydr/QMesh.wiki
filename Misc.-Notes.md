@@ -81,4 +81,7 @@ FM Micro-repeaters --
 	- Micro-repeaters encode/decode voice using codec2, and send out the encoded voice over QMesh
 
 
-
+### Documents:
+* [Coding Gains using Convolutional Codes ](http://www.eecs.umich.edu/courses/eecs555/chap9.pdf)
+* [Haystack presentation about using LDPC with LoRa](https://medium.com/@patburns/announcing-haystack-xr-mode-for-lora-fbf667164933)
+* [Libcorrect (easy-to-use implementation of Reed-Solomon and convolutional codes](https://github.com/quiet/libcorrect)
