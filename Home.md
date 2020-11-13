@@ -1,7 +1,12 @@
 # Welcome to the QMesh wiki!
 
-## Forward Error Correction (FEC)
-QMesh is currently working to implement Forward Error Correction (FEC) into its communications stack. While LoRa does provide some built-in forward error correction, it's a fairly basic Hamming code. By using more advanced codes (RSV, LDPC, turbo, etc.), we can probably improve the receive sensitivity of the radio. Moreover, these more-sophisticated codes may enable lower Packet Error Rates (PER) under the challenging, collision-rich environment of a synchronized flooded mesh. Currently, I am investigating using Reed-Solomon and convolutional codes from the Libcorrect project. While LDPC and turbo codes are better codes (i.e., they get closer to the Shannon channel capacity limit while being less computationally-complex), Libcorrect seems to require less implementation effort to use. As a result, QMesh will start off with the FEC provided by Libcorrect.
+Two novel techniques are applied to the LoRa Chirp Spread Spectrum (CSS) waveform in order to make QMesh work: Coded Chirp Spread Spectrum (CCSS) and Chirp Offset Multiple Access (COMA).
+
+## Coded Chirp Spread Spectrum (CCSS)
+Forward Error Correction (FEC) is essential to getting reliable communications in the presence of the large amount of self-interference that occurs with synchronized flooding. As a result, QMesh implements a sophisticated form of FEC on top of LoRa, currently Reed-Solomon-Viterbi (RSV). RSV is a combination of convolutional coding concatenated with Reed-Solomon coding. Used in the past in such applications as interplanetary spacecraft, RSV increases communication reliability for both weak signals as well as against interference. 
+
+## Chirp Offset Multiple Access (COMA)
+
 
 ### Documents:
 * [Coding Gains using Convolutional Codes ](http://www.eecs.umich.edu/courses/eecs555/chap9.pdf)
@@ -9,16 +14,13 @@ QMesh is currently working to implement Forward Error Correction (FEC) into its 
 * [Libcorrect (easy-to-use implementation of Reed-Solomon and convolutional codes](https://github.com/quiet/libcorrect)
 
 ## Hardware
-QMesh currently uses STM32 Nucleo boards with Mbed/Arduino shields. Two shields are used: an [SX1272](https://os.mbed.com/components/SX1272MB2xAS/) (or [https://os.mbed.com/components/SX1276MB1xAS/](SX1276)) Mbed shield, and a home-grown EEPROM shield for storing configuration and potential future logging ([KiCad Project](https://drive.google.com/open?id=1ueeo_N6TB14Pz7Nz8ymqp49NKRSyvyR8)). I am currently working on adapting some 1W modules to the Arduino/Mbed shield form factor, which should hopefully allow for considerably longer ranges in the future.
+QMesh uses fairly high-end STM32 MCUs such as the STM32F4, STM32L4, STM32F7, and STM32H7. These higher-end MCUs contain the large program flash size (1MiB+) and RAM (512KiB+) needed to support the QMesh system. QMesh currently uses the STM32 NUCLEO-144 development boards due to the large amount of I/O available in their "Zio" connectors (Zio connectors are a superset of the Arduino shield form factor). Attached to the NUCLEO-144 boards is a custom board that contains several major components:
+1. A 1W SX126X-based LoRa module. 
+2. A 128Mbit QSPI NOR flash. This is used to store configuration as well as logging information.
+3. 128x32 I2C OLED display. Allows for displaying some basic status information.
 
-For Nucleo boards, please choose one that is supported by Mbed. If you don't want to have to spin a carrier card, you will want one with a Zio/Mbed connector (e.g. the Nucleo-144 boards), which will allow you to use Arduino shields with it. I am currently using two different boards for developing QMesh: the NUCLEO-F412ZG and the NUCLEO-STM32F746ZG. Both are roughly $25 on Digi-Key before S&H. For development, I would recommend the former board, as it is supported by PyOCD for single-step debugging. The latter board is interesting as it has a powerful Cortex-M7 running at 216MHz (the other board has a Cortex-M4 running at 100MHz). Either MCU should be capable enough (256KB+ SRAM, 1MB Flash), though the Cortex-M7 may be useful in the future for powerful EDAC schemes and/or audio encoding/decoding.
-
-## Building
-QMesh currently uses the Mbed framework. Please see [these instructions](https://os.mbed.com/docs/mbed-os/v5.12/tools/installation-and-setup.html) for setting up the Mbed CLI. The CLI will allow you to finish configuring and initializing the project as well as building the project and flashing it to a board. You will also need a C/C++ compiler. ARMC6 and GCC seem to work fine (ARMC6 comes with Mbed Studio, but you have to purchase otherwise), although ARM's compiler appears to produce smaller binaries. Using the previously-recommended boards, code size is largely irrelevant, since QMesh uses less than 150KB of flash, and under 32K of SRAM.
-
-I am using Mbed Studio for a lot of the development, since it provides a reasonably easy-to-use IDE. You can download it [here](https://os.mbed.com/studio/). Note that it is an alpha version, so there's various quirks and brokenness about it. That being said, it does its job reasonably well. Note that it comes with the ARMC6 compiler. While you can load code on either of the previously-mentioned STM32 nucleo boards, only the NUCLEO-F412ZG supports single-step debugging.
-
-Once the tools are installed, clone the QMesh repo. Everything you need should be there, except for `mbed-os`. To get `mbed-os`, type `mbed new .` in the directory that you just cloned. Doing this will cause the Mbed tools to clone `mbed-os` into the directory. Note that `mbed-os` is pushing almost a gigabyte of source, so you might want to make some coffee while you wait. After that's checked out, you should be good to go, either with the command line or with Mbed Studio. The initial compile will take some time, as it has to compile the whole of `mbed-os`.
+## Software
+QMesh currently uses the Mbed framework, and is developed with Mbed Studio and the ARMC6 compiler.  The Mbed framework provides key components such as an RTOS, drivers, and a filesystem for the QSPI NOR flash.
 
 
 ## Discord Development
