@@ -9,3 +9,5 @@
 [4] B. Armstrong, "C library for Convolutional codes and Reed-Solomon", https://github.com/quiet/libcorrect .
 
 [5] P. Burns, "Announcing Haystack XR Mode for LoRa", https://medium.com/@patburns/announcing-haystack-xr-mode-for-lora-fbf667164933.
+
+[6] M. Wegmann, "Reliable 3rd Generation Data Collection", https://pub.tik.ee.ethz.ch/students/2018-FS/MA-2018-08.pdf.
