@@ -13,6 +13,9 @@ Chirp Offset Multiple Access (COMA) is a technique that adds randomized, control
 
 LoRa has two potential ways to “spread out” transmissions in order to increase the likelihood of successful capture. The first technique involves spreading out transmit energy at the chip level. Given that LoRa chirps are not continuous frequency sweeps, but rather a series of discrete chirps, slightly shifting the frequencies of the chips should reduce their interference between them. Likewise, by shifting the chirps in frequency and/or time, it should be similarly possible to reduce the amount of interference between colliding packets and increase the likelihood of successful capture. Figures 2 and 3 show how frequency and time shift reduce overlap between transmissions and increase the likelihood of successful capture.
 
+## Frequency Hopping Spread Spectrum (FHSS)
+QMesh also supports "slow" (i.e., per-packet) frequency-hopping spread spectrum. Spreading out transmissions across multiple channels provides an extra measure of robustness to QMesh communications.
+
 ## Hardware
 QMesh uses fairly high-end STM32 MCUs such as the STM32F4, STM32L4, STM32F7, and STM32H7. These higher-end MCUs contain the large program flash size (1MiB+) and RAM (512KiB+) needed to support the QMesh system. QMesh currently uses the STM32 NUCLEO-144 development boards due to the large amount of I/O available in their "Zio" connectors (Zio connectors are a superset of the Arduino shield form factor). Attached to the NUCLEO-144 boards is a custom board that contains several major components:
 1. A 1W SX126X-based LoRa module. 
