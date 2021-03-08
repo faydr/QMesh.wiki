@@ -1,7 +1,12 @@
-1. uSD Slot for long-term logging
-2. FM Module (RDA1846S)
+1. STM32F412 (64-pin LQFP package)
+2. Keep the QSPI flash
 3. Use a 4-layer board
-4. Add more LEDs (Tx, Rx, Rx Success, Rx Fail) -- Consider using an I2C I/O expander to simplify number of pins needed
+4. Add more LEDs (Tx, Rx, Rx Success, Rx Fail)
 5. Fix the reversed I2C SCL and SDA for the OLED display
-6. Audio monitoring pins (or even a 3.5mm jack)
-7. CPLD-based interface -- use a CPLD (probably paired with an SRAM for storing commandsets and buffering received data. Add a TCXO for more accurate timing as well. Such a setup should help with e.g. lowering the power consumption and improving timing accuracy for higher speeds.
+6. Use a 3.3V LDO to supply the STM32 and other 3.3V peripherals
+7. Add in a DIP switch, have pins 0 and 1 connect to BOOT0 and BOOT1 respectively
+8. Add in a USB->UART bridge chip (FT232RL-REEL is a basic part at JLCPCB)
+9. Have two different Micro-USB ports -- one for power, one for USB->UART
+10. Have to XO's for the STM32 -- one 8MHz for the main clock, one 32KHz one for the RTC.
+11. Put in a coin cell battery holder
+12. Add in a Samtec connector for the ST-Link header
