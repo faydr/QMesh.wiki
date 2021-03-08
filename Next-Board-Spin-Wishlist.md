@@ -10,3 +10,4 @@
 10. Have to XO's for the STM32 -- one 8MHz for the main clock, one 32KHz one for the RTC.
 11. Put in a coin cell battery holder
 12. Add in a Samtec connector for the ST-Link header
+13. Add two HC-05 modules to allow for two different KISS devices to interface (https://github.com/hitov/kicad-radio-libraries/tree/master/footprints)
