@@ -16,4 +16,4 @@
 
 Preliminary BOM
 1. LDO -- https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_AMS_AMS1117-3-3_AMS1117-3-3_C6186.html/?href=jlc-SMT
-2. 
+2. 22uF Tantalum cap for LDO -- https://lcsc.com/product-detail/Tantalum-Capacitors_AVX_TAJB226K016RNJ_22uF-226-10-16V_C8020.html/?href=jlc-SMT
