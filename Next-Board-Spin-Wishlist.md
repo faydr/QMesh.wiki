@@ -11,3 +11,9 @@
 11. Put in a coin cell battery holder
 12. Add in a Samtec connector for the ST-Link header
 13. Add two HC-05 modules to allow for two different KISS devices to interface (https://github.com/hitov/kicad-radio-libraries/tree/master/footprints)
+
+
+
+Preliminary BOM
+1. LDO -- https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_AMS_AMS1117-3-3_AMS1117-3-3_C6186.html/?href=jlc-SMT
+2. 
